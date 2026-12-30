@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>Ko'pkari</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "./kutubxona/three.module.js" } }</script>
+</head>
+<body>
+<canvas id="sahna"></canvas>
+<div id="yozuvlar"></div>
+<div id="hud" hidden>
+  <div id="yuqori"><div id="davra"></div><div id="ish"></div></div>
+  <div id="ochko"></div>
+  <div id="k1" class="kishi"></div><div id="k2" class="kishi" hidden></div>
+  <div id="sanoq"></div>
+  <div id="chet"><div hidden><i>➤</i><span>Uloq</span></div><div hidden class="nishon"><i>➤</i><span>Nishon</span></div></div>
+  <div id="tutish" hidden><b></b><div><i></i></div></div>
+  <div id="xabar" role="status"></div>
+</div>
+<div id="telefon" hidden><div id="joystik"><i></i></div><div id="amal"><button data-a="turt">TURTKI</button><button data-a="chop">CHOPISH</button><button data-a="ol">OLISH</button></div></div>
+<div id="oyna" class="menyu">
+  <h1 id="sarlavha">KO'PKARI</h1>
+  <p id="matn">Yuklanmoqda…</p>
+  <div id="natija"></div>
+  <div id="tanlov" hidden><div id="rejimlar"></div><div id="dalalar"></div><div id="otlar"></div></div>
+  <div id="yordam"></div>
+  <div id="amallar"><button id="boshla">…</button><button id="ikkinchi" hidden></button></div>
+</div>
+<div id="tugmalar"><button id="pauza" title="Pauza (P)">⏸</button><button id="ovoz" title="Ovoz (M)">🔊</button></div>
+<script type="module" src="js/oyin.js"></script>
+<noscript>O'yin uchun JavaScript yoqilgan bo'lishi kerak.</noscript>
+</body>
+</html>
