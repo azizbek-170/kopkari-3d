@@ -1,5 +1,9 @@
 # Ko'pkari — ot ustida uloq talashish 3D o'yini
 
+### ▶ [Brauzerda oʻynash](https://azizbek-170.github.io/kopkari-3d/)
+
+[![Ko'pkari oʻyinidan kadr](rasm.jpg)](https://azizbek-170.github.io/kopkari-3d/)
+
 **Ishga tushirish:** PyCharm'da `main.py` ni oching va ▶ Run bosing. O'yin brauzerda ochiladi.
 Hech narsa o'rnatish shart emas, internet ham kerak emas.
 
