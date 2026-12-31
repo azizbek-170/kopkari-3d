@@ -1,8 +1,10 @@
 # Ko'pkari — ot ustida uloq talashish 3D o'yini
 
-### ▶ [Brauzerda oʻynash](https://azizbek-170.github.io/kopkari-3d/)
+### ▶ [Brauzerda oʻynash](https://kopkari-3d.pages.dev/)
 
-[![Ko'pkari oʻyinidan kadr](rasm.jpg)](https://azizbek-170.github.io/kopkari-3d/)
+[![Ko'pkari oʻyinidan kadr](rasm.jpg)](https://kopkari-3d.pages.dev/)
+
+**Zaxira havola:** https://azizbek-170.github.io/kopkari-3d/
 
 **Tillar / Languages / Языки:** O'zbekcha, English, Русский. Til menyudagi tugmalar bilan tanlanadi, matnlar `web/js/tarjima.js` da.
 
